@@ -1,0 +1,4 @@
+# ignore all the file mentions here
+#which must not be tracked by git
+
+.env
